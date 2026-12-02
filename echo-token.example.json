@@ -1,0 +1,10 @@
+{
+  "database": "~/.echo-token/echo.db",
+  "reports": "~/.echo-token/reports",
+  "timezone": "Asia/Shanghai",
+  "report_project": "demo-film",
+  "max_chars": 12000,
+  "sources": [
+    {"path": "examples/day.jsonl", "format": "generic"}
+  ]
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "echo-token"
+version = "0.1.0"
+description = "Local, evidence-first daily reflection for human-agent collaboration"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+keywords = ["agent", "reflection", "memory", "skills", "observability"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+echo-token = "echo_token.cli:main"
+
+[tool.setuptools]
+packages = ["echo_token"]

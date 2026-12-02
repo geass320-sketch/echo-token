@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "project": "Echo Token",
+  "checked_on": "2026-12-02",
+  "scope": "Primary publications, official documentation and repository license files. No benchmark reproduction or third-party source vendoring.",
+  "runtime_dependencies_added_from_this_list": [],
+  "sources": [
+    {
+      "id": "reflexion",
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "kind": "paper_and_repository",
+      "first_published": "2023-03-20",
+      "publication": "NeurIPS 2023",
+      "url": "https://arxiv.org/abs/2303.11366",
+      "publication_url": "https://proceedings.neurips.cc/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html",
+      "repository_url": "https://github.com/noahshinn/reflexion",
+      "paper_license": {
+        "status": "verified",
+        "name": "CC-BY-4.0",
+        "evidence": "License link on the arXiv paper record",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "code_license": {
+        "status": "verified",
+        "name": "MIT",
+        "url": "https://github.com/noahshinn/reflexion/blob/main/LICENSE"
+      },
+      "mechanism": "Turn task feedback into a textual memory for subsequent attempts.",
+      "echo_token_decision": "Use evidence-backed experience candidates; require validation and approval before default reuse.",
+      "limits": "Task-benchmark results do not establish general productivity or cognitive benefits from daily reviews.",
+      "integration": "Conceptual reference only; no imported code or dependency."
+    },
+    {
+      "id": "a-mem",
+      "title": "A-MEM: Agentic Memory for LLM Agents",
+      "kind": "paper_and_repository",
+      "first_published": "2025-02-17",
+      "publication": "NeurIPS 2025, as stated on the paper record",
+      "url": "https://arxiv.org/abs/2502.12110",
+      "repository_url": "https://github.com/agiresearch/A-mem",
+      "paper_license": {
+        "status": "verified",
+        "name": "arXiv Non-exclusive license to distribute",
+        "evidence": "License link on the arXiv paper record",
+        "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html"
+      },
+      "code_license": {
+        "status": "verified_for_system_repository",
+        "name": "MIT",
+        "url": "https://github.com/agiresearch/A-mem/blob/main/LICENSE",
+        "note": "Paper-evaluation repository and third-party datasets were not separately audited."
+      },
+      "mechanism": "Organize memories as structured, linked notes with contextual attributes.",
+      "echo_token_decision": "Use explicit tags, scope, provenance and replacement links before adding model-generated memory graphs.",
+      "limits": "Automatic note generation and memory revision add model costs and opportunities for erroneous updates.",
+      "integration": "Conceptual reference only; no imported code or dependency."
+    },
+    {
+      "id": "mem0",
+      "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+      "kind": "paper_and_repository",
+      "first_published": "2025-04-28",
+      "publication": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2504.19413",
+      "repository_url": "https://github.com/mem0ai/mem0",
+      "paper_license": {
+        "status": "verified",
+        "name": "arXiv Non-exclusive license to distribute",
+        "evidence": "License link on the arXiv paper record",
+        "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html"
+      },
+      "code_license": {
+        "status": "verified",
+        "name": "Apache-2.0",
+        "url": "https://github.com/mem0ai/mem0/blob/main/LICENSE"
+      },
+      "mechanism": "Extract, consolidate and retrieve salient conversational memory.",
+      "echo_token_decision": "Retrieve a small relevant set of approved experiences rather than repeatedly loading whole histories.",
+      "limits": "Reported LOCOMO performance and cost savings are specific to the paper's setup and are not Echo Token targets or measured results.",
+      "integration": "Conceptual reference only; no imported code or dependency."
+    },
+    {
+      "id": "memgpt-letta",
+      "title": "MemGPT: Towards LLMs as Operating Systems",
+      "kind": "paper_and_repository",
+      "first_published": "2023-10-12",
+      "paper_last_revised": "2024-02-12",
+      "publication": "arXiv paper",
+      "url": "https://arxiv.org/abs/2310.08560",
+      "repository_url": "https://github.com/letta-ai/letta",
+      "project_relationship_url": "https://www.letta.com/blog/memgpt-and-letta/",
+      "paper_license": {
+        "status": "verified",
+        "name": "CC-BY-4.0",
+        "evidence": "License link on the arXiv paper record",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "code_license": {
+        "status": "verified_for_letta_repository",
+        "name": "Apache-2.0",
+        "url": "https://github.com/letta-ai/letta/blob/main/LICENSE"
+      },
+      "mechanism": "Manage limited model context using multiple memory tiers.",
+      "echo_token_decision": "Separate raw events, daily summaries and approved experiences without deploying an agent runtime.",
+      "limits": "The MemGPT research pattern and the Letta runtime are distinct; adopting a pattern does not create a Letta integration.",
+      "integration": "Conceptual reference only; no imported code or dependency."
+    },
+    {
+      "id": "otel-genai",
+      "title": "OpenTelemetry GenAI Semantic Conventions",
+      "kind": "living_specification_and_repository",
+      "first_published": null,
+      "publication": "Living specification; Development at time of verification",
+      "url": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/README.md",
+      "attributes_url": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/model/gen-ai/registry.yaml",
+      "repository_url": "https://github.com/open-telemetry/semantic-conventions-genai",
+      "migration_notice_url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+      "document_license": {
+        "status": "verified_at_repository_root",
+        "name": "Apache-2.0",
+        "url": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/LICENSE"
+      },
+      "mechanism": "Define consistent GenAI operation, conversation and usage semantics.",
+      "echo_token_decision": "Keep internal schema versions and provenance. Treat cached input and reasoning output as subsets of totals and preserve unknown usage.",
+      "limits": "The specification is evolving. Internal field alignment does not establish OTLP compliance; aggregate and operation-level counts need separate handling.",
+      "integration": "Semantic reference only; no telemetry SDK, collector, copied schema or exporter dependency."
+    },
+    {
+      "id": "langfuse",
+      "title": "Langfuse Observability",
+      "kind": "official_documentation_and_repository",
+      "first_published": null,
+      "publication": "Living product documentation",
+      "url": "https://langfuse.com/docs/observability/overview",
+      "repository_url": "https://github.com/langfuse/langfuse",
+      "document_license": {
+        "status": "not_separately_verified_for_hosted_docs",
+        "name": null,
+        "handling": "Link only; do not mirror hosted documentation."
+      },
+      "code_license": {
+        "status": "verified_with_directory_exceptions",
+        "name": "MIT core; separate Enterprise License for specified ee directories",
+        "url": "https://github.com/langfuse/langfuse/blob/main/LICENSE",
+        "enterprise_license_url": "https://github.com/langfuse/langfuse/blob/main/ee/LICENSE"
+      },
+      "mechanism": "Associate model calls, tool activity, latency, cost and evaluations with traces.",
+      "echo_token_decision": "Keep each report finding traceable to events; defer a full observability deployment.",
+      "limits": "Runtime observability requires actual instrumentation or exports; it cannot recover inaccessible agent histories.",
+      "integration": "Conceptual reference only; no imported code or dependency."
+    },
+    {
+      "id": "lost-in-the-middle",
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "kind": "paper_and_repository",
+      "publication": "Transactions of the Association for Computational Linguistics, volume 12",
+      "url": "https://aclanthology.org/2024.tacl-1.9/",
+      "doi": "10.1162/tacl_a_00638",
+      "repository_url": "https://github.com/nelson-liu/lost-in-the-middle",
+      "paper_license": {
+        "status": "not_separately_verified",
+        "name": null,
+        "handling": "Link to publication; do not redistribute paper."
+      },
+      "code_license": {
+        "status": "verified",
+        "name": "MIT",
+        "url": "https://github.com/nelson-liu/lost-in-the-middle/blob/main/LICENSE"
+      },
+      "mechanism": "Evaluate the effect of evidence position within long input contexts.",
+      "echo_token_decision": "Use bounded review context and place supporting event references beside findings.",
+      "limits": "Results concern the paper's models and tasks; current models need separate evaluation.",
+      "integration": "Conceptual reference only; no imported code, benchmark data or dependency.",
+      "publication_date": "2024"
+    },
+    {
+      "id": "critical-thinking-survey",
+      "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+      "kind": "empirical_survey_paper",
+      "publication": "CHI 2025",
+      "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/",
+      "pdf_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf",
+      "doi": "10.1145/3706598.3713778",
+      "repository_url": null,
+      "paper_license": {
+        "status": "verified_on_pdf_first_page",
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "code_license": {
+        "status": "not_applicable_no_repository_verified",
+        "name": null
+      },
+      "mechanism": "Study self-reported relationships among confidence, AI use and critical-thinking effort in knowledge work.",
+      "echo_token_decision": "Keep a human review step for key choices, evidence, alternatives and applicability.",
+      "limits": "Self-report associations do not prove causal long-term cognitive decline, and the study does not test nightly podcasts as an intervention.",
+      "integration": "Design motivation only; no imported survey data or dependency.",
+      "publication_date": "2025-04"
+    }
+  ]
+}
