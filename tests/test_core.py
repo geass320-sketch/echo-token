@@ -5,6 +5,7 @@ from copy import deepcopy
 import io
 import json
 import sqlite3
+from contextlib import closing
 from pathlib import Path
 import tempfile
 import unittest
@@ -290,11 +291,12 @@ class CoreTests(unittest.TestCase):
 
     def test_unrelated_database_is_not_modified(self):
         path = self.path / "other.db"
-        with sqlite3.connect(path) as other:
+        with closing(sqlite3.connect(path)) as other:
             other.execute("CREATE TABLE unrelated (id INTEGER)")
+            other.commit()
         with self.assertRaises(EchoError):
             Store(path)
-        with sqlite3.connect(path) as other:
+        with closing(sqlite3.connect(path)) as other:
             self.assertEqual(other.execute("SELECT name FROM sqlite_master WHERE type = 'table'").fetchall(), [("unrelated",)])
 
 
